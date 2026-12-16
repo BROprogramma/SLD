@@ -8,7 +8,7 @@
            targetNamespace="http://www.broservices.nl/xsd/dssld/1"
            elementFormDefault="qualified"
            attributeFormDefault="unqualified"
-           version="1.0.0">
+           version="1.1.0">
     <xs:annotation>
         <xs:appinfo source="http://schemas.opengis.net/gmlsfProfile/2.0/gmlsfLevels.xsd">
             <gmlsf:ComplianceLevel>0</gmlsf:ComplianceLevel>
@@ -16,11 +16,11 @@
     </xs:annotation>
 
     <xs:import namespace="http://www.broservices.nl/xsd/sldcommon/1" schemaLocation="sldcommon.xsd"/>
-    <xs:import namespace="http://www.sikb.nl/imsikb0101" schemaLocation="imsikb0101_v15.0.xsd"/>
+    <xs:import namespace="http://www.sikb.nl/imsikb0101" schemaLocation="imsikb0101_v14.9.0.xsd"/>
     <xs:import namespace="http://www.opengis.net/gml/3.2" schemaLocation="http://schemas.opengis.net/gml/3.2.1/gml.xsd"/>
     <!--
     <xs:import namespace="http://www.broservices.nl/xsd/sldcommon/1" schemaLocation="https://schema.broservices.nl/xsd/sld/1/sldcommon.xsd"/>
-    <xs:import namespace="http://www.sikb.nl/imsikb0101/1.1" schemaLocation="https://schema.broservices.nl/xsd/imsikb0101/15.0/imsikb0101_v15.0.xsd"/>
+    <xs:import namespace="http://www.sikb.nl/imsikb0101/1.1" schemaLocation="https://schema.broservices.nl/xsd/imsikb0101/14.8/imsikb0101_v14.8.0.xsd"/>
     <xs:import namespace="http://www.opengis.net/gml/3.2" schemaLocation="https://schema.broservices.nl/profile/gml/1/gml-profile.xsd"/>
     -->
 
